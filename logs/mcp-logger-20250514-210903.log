@@ -1,0 +1,54 @@
+2025-05-14T21:09:03.924+0700	[34mINFO[0m	Warning: .env file not found, using environment variables only
+2025-05-14T21:09:03.924+0700	[34mINFO[0m	Loading configuration from: /home/bhd/Documents/Projects/bhd/db-mcp-server/config.json
+2025-05-14T21:09:03.924+0700	[34mINFO[0m	Using database configuration from: /home/bhd/Documents/Projects/bhd/db-mcp-server/config.json
+2025-05-14T21:09:03.926+0700	[34mINFO[0m	Detected 1 database connections: [bide_pg]
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Will dynamically generate database tools for each connection
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Found 1 database connections for tool registration: [bide_pg]
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tools for database bide_pg
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Using special handling for PostgreSQL database: bide_pg
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Created mock database info for PostgreSQL database bide_pg: map[database:bide_pg tables:[]]
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Completed registering tools for database bide_pg
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tools for database bide_pg
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'list_databases' of type 'list_databases' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool list_databases
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'sql' of type 'sql' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool sql
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'db_stats' of type 'db_stats' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool db_stats
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'table_stats' of type 'table_stats' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool table_stats
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_indexes' of type 'get_indexes' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_indexes
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_constraints' of type 'get_constraints' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_constraints
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_views' of type 'get_views' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_views
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_types' of type 'get_types' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_types
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_schemas' of type 'get_schemas' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_schemas
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_sample_data' of type 'get_sample_data' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_sample_data
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Registering tool 'get_unique_values' of type 'get_unique_values' (database: )
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Successfully registered tool get_unique_values
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Finished registering tools
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Available database tools:
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	  Database bide_pg:
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - query_bide_pg: Execute SQL queries
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - execute_bide_pg: Execute SQL statements
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - transaction_bide_pg: Manage transactions
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - performance_bide_pg: Analyze query performance
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - schema_bide_pg: Get database schema
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	  Common tools:
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - list_databases: List all available databases with detailed connection information
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - sql: Execute SQL on any database (requires database parameter)
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - db_stats: Retrieve comprehensive database statistics and metrics
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - table_stats: Retrieve detailed statistics for a specific database table
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_indexes: Retrieve all indexes from a database with detailed information
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_constraints: Retrieve all constraints from a database with detailed information
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_views: Retrieve all views from a database with their definitions
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_types: Retrieve all custom data types from a database
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_schemas: Retrieve all schemas from a database with detailed information
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_sample_data: Retrieve a sample of data from a database table
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	    - get_unique_values: Retrieve all unique values from a column in a database table
+2025-05-14T21:09:03.927+0700	[34mINFO[0m	Created default session: default-session
